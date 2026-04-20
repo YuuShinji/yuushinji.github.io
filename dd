@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head> <style>
+  body {
+    background-color: #ffffff;
+    text-align: left;
+    font-family: Arial;
+  }
+  h1 {
+    color: black;
+  }
+</style>
+  <title>테스트용 웹페이지</title>
+</head>
+<body>
+  <h1>하이용 ㅋㅋ</h1>
+  <p>made by shinji.</p>
+</body>
+</html>
